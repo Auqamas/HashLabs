@@ -454,46 +454,69 @@
     <section class="w-full flex justify-center px-4 sm:px-6 md:px-8 py-8 md:py-10 font-raleway">
       <div class="relative w-full max-w-[1600px] h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
 
-        <!-- Image: on shrink, lock focus to the left (CEO) so he stays in frame -->
-        <img src="/assets/team/CEO-Images.png" alt="CEO" class="ceo-banner-img w-full h-full object-cover">
-        <!-- Overlay -->
-        <div class="absolute inset-0 bg-black/20 flex items-end justify-end p-4 sm:p-5 md:pr-5 md:pb-5 text-white">
+        <!-- Image: keep CEO (left) in frame on narrower screens -->
+        <img src="/assets/team/CEO-Images.png?v=3" alt="CEO Farhan Maqsood" class="ceo-banner-img w-full h-full object-cover">
 
-          <div class="max-w-[220px] sm:max-w-[300px] md:max-w-[400px] text-left space-y-1">
-            <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none">CEO</h1>
+        <!-- Soft scrim so bright office tones don't wash out the copy -->
+        <div class="ceo-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+        <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
+          <div class="ceo-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
+            <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CEO</h1>
             <h2 class="text-lg sm:text-xl md:text-2xl font-semibold leading-none">Farhan Maqsood</h2>
-            <p class="text-xs sm:text-sm md:text-base leading-tight">
+            <p class="text-xs sm:text-sm md:text-base leading-snug text-white/90">
               Leading The Hash Labs with a focus on software excellence, practical AI, and IT systems that help clients grow with confidence.
             </p>
           </div>
-
         </div>
       </div>
     </section>
     <style>
-      /* Wide screens: natural framing. Narrower screens: pull left (CEO) into view. */
       .ceo-banner-img {
-        object-position: 35% center;
+        object-position: 28% center;
       }
       @media (max-width: 1280px) {
-        .ceo-banner-img {
-          object-position: 22% center;
-        }
+        .ceo-banner-img { object-position: 18% center; }
       }
       @media (max-width: 1024px) {
-        .ceo-banner-img {
-          object-position: 12% center;
-        }
+        .ceo-banner-img { object-position: 10% center; }
       }
       @media (max-width: 768px) {
-        .ceo-banner-img {
-          object-position: left center;
-        }
+        .ceo-banner-img { object-position: left center; }
       }
-      @media (max-width: 480px) {
-        .ceo-banner-img {
-          /* Keep CEO fully in frame; crop the empty right side instead */
-          object-position: 0% center;
+
+      /* Bottom-right wash: keeps photo open on the left, readable text on the right */
+      .ceo-banner-scrim {
+        background:
+          linear-gradient(
+            to top,
+            rgba(8, 12, 18, 0.78) 0%,
+            rgba(8, 12, 18, 0.45) 32%,
+            rgba(8, 12, 18, 0.12) 58%,
+            transparent 78%
+          ),
+          linear-gradient(
+            to left,
+            rgba(8, 12, 18, 0.62) 0%,
+            rgba(8, 12, 18, 0.28) 38%,
+            transparent 68%
+          );
+      }
+
+      .ceo-banner-copy {
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+      }
+
+      @media (max-width: 640px) {
+        .ceo-banner-scrim {
+          background:
+            linear-gradient(
+              to top,
+              rgba(8, 12, 18, 0.86) 0%,
+              rgba(8, 12, 18, 0.55) 38%,
+              rgba(8, 12, 18, 0.18) 68%,
+              transparent 88%
+            );
         }
       }
     </style>
