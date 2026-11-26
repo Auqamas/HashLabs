@@ -455,7 +455,10 @@
       <div class="relative w-full max-w-[1600px] h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
 
         <!-- Image: keep CEO (left) in frame on narrower screens -->
-        <img src="/assets/team/CEO-Images.png?v=3" alt="CEO Farhan Maqsood" class="ceo-banner-img w-full h-full object-cover">
+        <picture>
+          <source srcset="/assets/team/CEO-Images.webp?v=4" type="image/webp">
+          <img src="/assets/team/CEO-Images.jpg?v=4" alt="CEO Farhan Maqsood" class="ceo-banner-img w-full h-full object-cover">
+        </picture>
 
         <!-- Soft scrim so bright office tones don't wash out the copy -->
         <div class="ceo-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
@@ -473,7 +476,17 @@
     </section>
     <style>
       .ceo-banner-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
         object-position: 28% center;
+      }
+      picture:has(.ceo-banner-img) {
+        position: absolute;
+        inset: 0;
+        display: block;
       }
       @media (max-width: 1280px) {
         .ceo-banner-img { object-position: 18% center; }
