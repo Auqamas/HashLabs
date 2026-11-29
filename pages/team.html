@@ -450,56 +450,61 @@
       }
     </style>
 
-    <!-- CEO Animator Start -->
-    <section class="w-full flex justify-center px-4 sm:px-6 md:px-8 py-8 md:py-10 font-raleway">
-      <div class="relative w-full max-w-[1600px] h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
+    <!-- Leadership Start -->
+    <section class="w-full px-4 sm:px-6 md:px-8 py-8 md:py-10 font-raleway">
+      <div class="max-w-[1600px] mx-auto grid grid-cols-1 xl:grid-cols-2 gap-5 md:gap-6">
+        <div class="leadership-card relative h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
+          <img src="/assets/team/CEO-Images.jpg?v=5" alt="CEO Farhan Maqsood" class="leadership-banner-img leadership-banner-ceo w-full h-full object-cover">
+          <div class="leadership-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+          <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
+            <div class="leadership-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
+              <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CEO</h1>
+              <h2 class="text-lg sm:text-xl md:text-2xl font-semibold leading-none">Farhan Maqsood</h2>
+              <p class="text-xs sm:text-sm md:text-base leading-snug text-white/90">
+                Leading The Hash Labs with a focus on software excellence, practical AI, and IT systems that help clients grow with confidence.
+              </p>
+            </div>
+          </div>
+        </div>
 
-        <!-- Image: keep CEO (left) in frame on narrower screens -->
-        <picture>
-          <source srcset="/assets/team/CEO-Images.webp?v=4" type="image/webp">
-          <img src="/assets/team/CEO-Images.jpg?v=4" alt="CEO Farhan Maqsood" class="ceo-banner-img w-full h-full object-cover">
-        </picture>
-
-        <!-- Soft scrim so bright office tones don't wash out the copy -->
-        <div class="ceo-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
-
-        <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
-          <div class="ceo-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
-            <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CEO</h1>
-            <h2 class="text-lg sm:text-xl md:text-2xl font-semibold leading-none">Farhan Maqsood</h2>
-            <p class="text-xs sm:text-sm md:text-base leading-snug text-white/90">
-              Leading The Hash Labs with a focus on software excellence, practical AI, and IT systems that help clients grow with confidence.
-            </p>
+        <div class="leadership-card relative h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
+          <img src="/assets/team/CVO-Images.jpg?v=1" alt="CVO Hassan Khan Sherwani" class="leadership-banner-img leadership-banner-cvo w-full h-full object-cover">
+          <div class="leadership-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+          <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
+            <div class="leadership-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
+              <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CVO</h1>
+              <h2 class="text-lg sm:text-xl md:text-2xl font-semibold leading-none">Hassan Khan Sherwani</h2>
+              <p class="text-xs sm:text-sm md:text-base leading-snug text-white/90">
+                Driving vision, brand direction, and client-facing strategy with a practical, product-first approach at Hash Labs.
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
     <style>
-      .ceo-banner-img {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
+      .leadership-banner-img {
         object-position: 28% center;
       }
-      picture:has(.ceo-banner-img) {
-        position: absolute;
-        inset: 0;
-        display: block;
-      }
       @media (max-width: 1280px) {
-        .ceo-banner-img { object-position: 18% center; }
+        .leadership-banner-img { object-position: 18% center; }
       }
       @media (max-width: 1024px) {
-        .ceo-banner-img { object-position: 10% center; }
+        .leadership-banner-img { object-position: 10% center; }
       }
       @media (max-width: 768px) {
-        .ceo-banner-img { object-position: left center; }
+        .leadership-banner-img { object-position: left center; }
       }
 
-      /* Bottom-right wash: keeps photo open on the left, readable text on the right */
-      .ceo-banner-scrim {
+      .leadership-banner-ceo {
+        object-position: 28% center;
+      }
+
+      .leadership-banner-cvo {
+        object-position: 20% center;
+      }
+
+      .leadership-banner-scrim {
         background:
           linear-gradient(
             to top,
@@ -516,12 +521,12 @@
           );
       }
 
-      .ceo-banner-copy {
+      .leadership-banner-copy {
         text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
       }
 
       @media (max-width: 640px) {
-        .ceo-banner-scrim {
+        .leadership-banner-scrim {
           background:
             linear-gradient(
               to top,
@@ -531,9 +536,13 @@
               transparent 88%
             );
         }
+
+        .leadership-banner-cvo {
+          object-position: 12% center;
+        }
       }
     </style>
-    <!-- CEO Animator End -->
+    <!-- Leadership End -->
 
     <!-- CEO Stats Start -->
     <section class="ceo-stats w-full px-4 sm:px-6 md:px-12 lg:px-20 py-12 sm:py-16 md:py-24 font-raleway">
@@ -543,7 +552,7 @@
         <h1 class="ceo-stats-heading text-3xl sm:text-4xl md:text-6xl lg:text-7xl tracking-tight font-semibold text-gray-900 mb-10 sm:mb-14 md:mb-24 max-w-5xl leading-[1.15]">
           We're Building
           <span class="inline-flex items-center align-middle mx-1">
-            <img src="/assets/images/sim-img.png?v=2" alt="" class="w-10 h-8 sm:w-14 sm:h-10 md:w-24 md:h-12 rounded-full object-cover">
+            <img src="/assets/images/sim img.png" alt="" class="w-10 h-8 sm:w-14 sm:h-10 md:w-24 md:h-12 rounded-full object-cover">
           </span>
           <span class="font-extralight font-dm tracking-tight">
             Software Platforms
