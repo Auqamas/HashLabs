@@ -452,37 +452,100 @@
 
     <!-- Leadership Start -->
     <section class="w-full px-4 sm:px-6 md:px-8 py-8 md:py-10 font-raleway">
-      <div class="max-w-[1600px] mx-auto grid grid-cols-1 xl:grid-cols-2 gap-5 md:gap-6">
-        <div class="leadership-card relative h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
-          <img src="/assets/team/CEO-Images.jpg?v=5" alt="CEO Farhan Maqsood" class="leadership-banner-img leadership-banner-ceo w-full h-full object-cover">
-          <div class="leadership-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
-          <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
-            <div class="leadership-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
-              <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CEO</h1>
-              <h2 class="text-lg sm:text-xl md:text-2xl font-semibold leading-none">Farhan Maqsood</h2>
-              <p class="text-xs sm:text-sm md:text-base leading-snug text-white/90">
-                Leading The Hash Labs with a focus on software excellence, practical AI, and IT systems that help clients grow with confidence.
-              </p>
+      <div class="max-w-[1600px] mx-auto">
+        <div class="swiper leadership-swiper rounded-xl overflow-hidden">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="leadership-card relative h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
+                <img src="/assets/team/CEO-Images.jpg?v=5" alt="CCO Hassan Khan Sherwani" class="leadership-banner-img leadership-banner-ceo w-full h-full object-cover">
+                <div class="leadership-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+                <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
+                  <div class="leadership-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
+                    <h1 class="leadership-copy-line text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CCO</h1>
+                    <h2 class="leadership-copy-line text-lg sm:text-xl md:text-2xl font-semibold leading-none">Hassan Khan Sherwani</h2>
+                    <p class="leadership-copy-line text-xs sm:text-sm md:text-base leading-snug text-white/90">
+                      Driving vision, brand direction, and client-facing strategy with a practical, product-first approach at Hash Labs.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="leadership-card relative h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
+                <img src="/assets/team/CVO-Images.jpg?v=1" alt="CEO Farhan Maqsood" class="leadership-banner-img leadership-banner-cvo w-full h-full object-cover">
+                <div class="leadership-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+                <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
+                  <div class="leadership-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
+                    <h1 class="leadership-copy-line text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CEO</h1>
+                    <h2 class="leadership-copy-line text-lg sm:text-xl md:text-2xl font-semibold leading-none">Farhan Maqsood</h2>
+                    <p class="leadership-copy-line text-xs sm:text-sm md:text-base leading-snug text-white/90">
+                      Leading The Hash Labs with a focus on software excellence, practical AI, and IT systems that help clients grow with confidence.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="leadership-card relative h-[420px] sm:h-[420px] md:h-[420px] lg:h-[500px] rounded-xl overflow-hidden">
-          <img src="/assets/team/CVO-Images.jpg?v=1" alt="CVO Hassan Khan Sherwani" class="leadership-banner-img leadership-banner-cvo w-full h-full object-cover">
-          <div class="leadership-banner-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
-          <div class="absolute inset-0 flex items-end justify-end p-4 sm:p-6 md:p-8 lg:p-10 text-white">
-            <div class="leadership-banner-copy max-w-[240px] sm:max-w-[320px] md:max-w-[420px] text-left space-y-1.5 sm:space-y-2">
-              <h1 class="text-xl sm:text-2xl md:text-3xl font-black leading-none tracking-tight">CVO</h1>
-              <h2 class="text-lg sm:text-xl md:text-2xl font-semibold leading-none">Hassan Khan Sherwani</h2>
-              <p class="text-xs sm:text-sm md:text-base leading-snug text-white/90">
-                Driving vision, brand direction, and client-facing strategy with a practical, product-first approach at Hash Labs.
-              </p>
-            </div>
+          <button type="button" class="leadership-swiper-arrow leadership-swiper-prev" aria-label="Previous leader">
+            <span>&larr;</span>
+          </button>
+          <button type="button" class="leadership-swiper-arrow leadership-swiper-next" aria-label="Next leader">
+            <span>&rarr;</span>
+          </button>
+
+          <div class="leadership-swiper-pagination-wrap">
+            <div class="leadership-swiper-pagination"></div>
           </div>
         </div>
       </div>
     </section>
     <style>
+      .leadership-swiper {
+        width: 100%;
+      }
+
+      .leadership-swiper .swiper-slide {
+        width: 100%;
+      }
+
+      .leadership-swiper-arrow {
+        position: absolute;
+        top: 50%;
+        z-index: 20;
+        width: 3rem;
+        height: 3rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(12, 18, 28, 0.45);
+        color: #fff;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transform: translateY(-50%);
+        transition: background 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
+      }
+
+      .leadership-swiper-arrow:hover {
+        background: rgba(12, 18, 28, 0.7);
+      }
+
+      .leadership-swiper-arrow span {
+        font-size: 1.25rem;
+        line-height: 1;
+      }
+
+      .leadership-swiper-prev {
+        left: 1rem;
+      }
+
+      .leadership-swiper-next {
+        right: 1rem;
+      }
+
       .leadership-banner-img {
         object-position: 28% center;
       }
@@ -525,6 +588,43 @@
         text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
       }
 
+      .leadership-copy-line {
+        will-change: transform, opacity;
+      }
+
+      .leadership-swiper-pagination-wrap {
+        position: absolute;
+        left: 50%;
+        bottom: 1rem;
+        z-index: 20;
+        transform: translateX(-50%);
+        display: flex;
+        justify-content: center;
+        pointer-events: none;
+      }
+
+      .leadership-swiper-pagination {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.35rem;
+        width: min(68px, 24vw);
+      }
+
+      .leadership-swiper-pagination .swiper-pagination-bullet {
+        flex: 1 1 0;
+        width: auto;
+        height: 0.2rem;
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.34);
+        opacity: 1;
+        margin: 0 !important;
+      }
+
+      .leadership-swiper-pagination .swiper-pagination-bullet-active {
+        background: #ffffff;
+      }
+
       @media (max-width: 640px) {
         .leadership-banner-scrim {
           background:
@@ -539,6 +639,23 @@
 
         .leadership-banner-cvo {
           object-position: 12% center;
+        }
+
+        .leadership-swiper-arrow {
+          width: 2.5rem;
+          height: 2.5rem;
+        }
+
+        .leadership-swiper-prev {
+          left: 0.75rem;
+        }
+
+        .leadership-swiper-next {
+          right: 0.75rem;
+        }
+
+        .leadership-swiper-pagination-wrap {
+          bottom: 0.75rem;
         }
       }
     </style>
@@ -812,6 +929,63 @@
     updateSlide();
     window.addEventListener("load", updateSlide);
   })();
+</script>
+
+<script>
+  window.addEventListener("load", function () {
+    if (typeof Swiper === "undefined") return;
+
+    const animateLeadershipText = (swiper) => {
+      if (typeof gsap === "undefined") return;
+
+      const slides = swiper.slides || [];
+      slides.forEach((slide) => {
+        const lines = slide.querySelectorAll(".leadership-copy-line");
+        gsap.set(lines, { autoAlpha: 0, x: 32 });
+      });
+
+      const activeSlide = slides[swiper.activeIndex];
+      if (!activeSlide) return;
+
+      const activeLines = activeSlide.querySelectorAll(".leadership-copy-line");
+      gsap.to(activeLines, {
+        autoAlpha: 1,
+        x: 0,
+        duration: 0.65,
+        ease: "power3.out",
+        stagger: 0.08,
+        clearProps: "transform"
+      });
+    };
+
+    new Swiper(".leadership-swiper", {
+      loop: true,
+      slidesPerView: 1,
+      speed: 700,
+      spaceBetween: 0,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true
+      },
+      navigation: {
+        nextEl: ".leadership-swiper-next",
+        prevEl: ".leadership-swiper-prev"
+      },
+      pagination: {
+        el: ".leadership-swiper-pagination",
+        clickable: true
+      },
+      on: {
+        init: function () {
+          animateLeadershipText(this);
+        },
+        slideChangeTransitionStart: function () {
+          animateLeadershipText(this);
+        }
+      }
+    });
+  });
 </script>
 
 <script src="https://cdn.tailwindcss.com"></script>
